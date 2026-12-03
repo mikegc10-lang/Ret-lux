@@ -1,0 +1,632 @@
+fecha,mes,semana,dia,vendedor,corner,marca,venta
+2027-01-01,Enero,W53,Vie,Valeria,Vireo H,Ardenne Jr,5720
+2027-01-01,Enero,W53,Vie,Valeria,Vireo H,Vireo H,36580
+2027-01-01,Enero,W53,Vie,Valeria,Vireo H,Bolsas,3090
+2027-01-01,Enero,W53,Vie,Santiago,Vireo M,Ardenne Sport,7800
+2027-01-01,Enero,W53,Vie,Santiago,Vireo M,Vireo H,9590
+2027-01-01,Enero,W53,Vie,Santiago,Vireo M,Vireo M,28510
+2027-01-01,Enero,W53,Vie,Santiago,Vireo M,Sport Kids,9930
+2027-01-01,Enero,W53,Vie,Renata,Vireo M,Vireo H,11990
+2027-01-01,Enero,W53,Vie,Renata,Vireo M,Vireo M,38920
+2027-01-01,Enero,W53,Vie,Lucía,Ardenne,Ardenne,31000
+2027-01-01,Enero,W53,Vie,Lucía,Ardenne,Vireo H,4170
+2027-01-01,Enero,W53,Vie,Lucía,Ardenne,Bolsas,2360
+2027-01-01,Enero,W53,Vie,Emiliano,Ardenne,Ardenne,38950
+2027-01-01,Enero,W53,Vie,Emiliano,Ardenne,Vireo H,4560
+2027-01-01,Enero,W53,Vie,Emiliano,Ardenne,Vireo M,11870
+2027-01-01,Enero,W53,Vie,Emiliano,Ardenne,Bolsas,5910
+2027-01-01,Enero,W53,Vie,Mateo,Ardenne Jr,Ardenne Jr,22300
+2027-01-01,Enero,W53,Vie,Mateo,Ardenne Jr,Sport Kids,2830
+2027-01-01,Enero,W53,Vie,Andrés,Ardenne Sport,Ardenne Sport,15010
+2027-01-01,Enero,W53,Vie,Andrés,Ardenne Sport,Bolsas,2430
+2027-01-02,Enero,W53,Sáb,Valeria,Vireo H,Ardenne Jr,15560
+2027-01-02,Enero,W53,Sáb,Valeria,Vireo H,Ardenne Sport,5790
+2027-01-02,Enero,W53,Sáb,Valeria,Vireo H,Vireo H,43930
+2027-01-02,Enero,W53,Sáb,Valeria,Vireo H,Vireo M,16070
+2027-01-02,Enero,W53,Sáb,Daniela,Vireo H,Ardenne Jr,7580
+2027-01-02,Enero,W53,Sáb,Daniela,Vireo H,Vireo H,87050
+2027-01-02,Enero,W53,Sáb,Daniela,Vireo H,Vireo M,7560
+2027-01-02,Enero,W53,Sáb,Daniela,Vireo H,Bolsas,5830
+2027-01-02,Enero,W53,Sáb,Renata,Vireo M,Ardenne Sport,10020
+2027-01-02,Enero,W53,Sáb,Renata,Vireo M,Vireo H,10480
+2027-01-02,Enero,W53,Sáb,Renata,Vireo M,Vireo M,28870
+2027-01-02,Enero,W53,Sáb,Renata,Vireo M,Sport Kids,3560
+2027-01-02,Enero,W53,Sáb,Lucía,Ardenne,Ardenne,54080
+2027-01-02,Enero,W53,Sáb,Lucía,Ardenne,Ardenne Sport,6030
+2027-01-02,Enero,W53,Sáb,Lucía,Ardenne,Vireo M,6750
+2027-01-02,Enero,W53,Sáb,Lucía,Ardenne,Sport Kids,13160
+2027-01-02,Enero,W53,Sáb,Emiliano,Ardenne,Ardenne,28300
+2027-01-02,Enero,W53,Sáb,Emiliano,Ardenne,Ardenne Jr,2410
+2027-01-02,Enero,W53,Sáb,Emiliano,Ardenne,Bolsas,8860
+2027-01-02,Enero,W53,Sáb,Mateo,Ardenne Jr,Ardenne,3180
+2027-01-02,Enero,W53,Sáb,Mateo,Ardenne Jr,Ardenne Jr,17970
+2027-01-02,Enero,W53,Sáb,Mateo,Ardenne Jr,Sport Kids,4510
+2027-01-02,Enero,W53,Sáb,Andrés,Ardenne Sport,Ardenne,3530
+2027-01-02,Enero,W53,Sáb,Andrés,Ardenne Sport,Ardenne Sport,16580
+2027-01-02,Enero,W53,Sáb,Andrés,Ardenne Sport,Vireo H,3520
+2027-01-03,Enero,W53,Dom,Valeria,Vireo H,Ardenne,15940
+2027-01-03,Enero,W53,Dom,Valeria,Vireo H,Ardenne Sport,14640
+2027-01-03,Enero,W53,Dom,Valeria,Vireo H,Vireo H,51480
+2027-01-03,Enero,W53,Dom,Valeria,Vireo H,Sport Kids,16250
+2027-01-03,Enero,W53,Dom,Daniela,Vireo H,Ardenne Sport,9410
+2027-01-03,Enero,W53,Dom,Daniela,Vireo H,Vireo H,41550
+2027-01-03,Enero,W53,Dom,Santiago,Vireo M,Vireo H,3520
+2027-01-03,Enero,W53,Dom,Santiago,Vireo M,Vireo M,33030
+2027-01-03,Enero,W53,Dom,Santiago,Vireo M,Bolsas,4000
+2027-01-03,Enero,W53,Dom,Renata,Vireo M,Ardenne Sport,1980
+2027-01-03,Enero,W53,Dom,Renata,Vireo M,Vireo H,7880
+2027-01-03,Enero,W53,Dom,Renata,Vireo M,Vireo M,21850
+2027-01-03,Enero,W53,Dom,Renata,Vireo M,Sport Kids,4980
+2027-01-03,Enero,W53,Dom,Emiliano,Ardenne,Ardenne,38920
+2027-01-03,Enero,W53,Dom,Emiliano,Ardenne,Ardenne Sport,11450
+2027-01-03,Enero,W53,Dom,Emiliano,Ardenne,Vireo H,6830
+2027-01-03,Enero,W53,Dom,Emiliano,Ardenne,Sport Kids,4250
+2027-01-03,Enero,W53,Dom,Mateo,Ardenne Jr,Ardenne Jr,9730
+2027-01-03,Enero,W53,Dom,Mateo,Ardenne Jr,Ardenne Sport,3490
+2027-01-03,Enero,W53,Dom,Mateo,Ardenne Jr,Sport Kids,2950
+2027-01-03,Enero,W53,Dom,Mateo,Ardenne Jr,Bolsas,2900
+2027-01-03,Enero,W53,Dom,Andrés,Ardenne Sport,Ardenne,2200
+2027-01-03,Enero,W53,Dom,Andrés,Ardenne Sport,Ardenne Jr,2260
+2027-01-03,Enero,W53,Dom,Andrés,Ardenne Sport,Ardenne Sport,9320
+2027-01-03,Enero,W53,Dom,Andrés,Ardenne Sport,Sport Kids,690
+2027-01-04,Enero,W53,Lun,Santiago,Vireo M,Ardenne Jr,1680
+2027-01-04,Enero,W53,Lun,Santiago,Vireo M,Vireo H,1560
+2027-01-04,Enero,W53,Lun,Santiago,Vireo M,Vireo M,11030
+2027-01-04,Enero,W53,Lun,Santiago,Vireo M,Bolsas,1400
+2027-01-04,Enero,W53,Lun,Lucía,Ardenne,Ardenne,24560
+2027-01-04,Enero,W53,Lun,Lucía,Ardenne,Vireo M,5680
+2027-01-04,Enero,W53,Lun,Emiliano,Ardenne,Ardenne,16500
+2027-01-04,Enero,W53,Lun,Emiliano,Ardenne,Ardenne Sport,2360
+2027-01-04,Enero,W53,Lun,Andrés,Ardenne Sport,Ardenne Jr,730
+2027-01-04,Enero,W53,Lun,Andrés,Ardenne Sport,Ardenne Sport,9280
+2027-01-04,Enero,W53,Lun,Andrés,Ardenne Sport,Bolsas,3030
+2027-01-05,Enero,W53,Mar,Valeria,Vireo H,Vireo H,25740
+2027-01-05,Enero,W53,Mar,Valeria,Vireo H,Vireo M,2060
+2027-01-05,Enero,W53,Mar,Valeria,Vireo H,Sport Kids,2590
+2027-01-05,Enero,W53,Mar,Daniela,Vireo H,Ardenne Jr,9170
+2027-01-05,Enero,W53,Mar,Daniela,Vireo H,Ardenne Sport,8900
+2027-01-05,Enero,W53,Mar,Daniela,Vireo H,Vireo H,30140
+2027-01-05,Enero,W53,Mar,Santiago,Vireo M,Ardenne Jr,4970
+2027-01-05,Enero,W53,Mar,Santiago,Vireo M,Vireo H,4200
+2027-01-05,Enero,W53,Mar,Santiago,Vireo M,Vireo M,14820
+2027-01-05,Enero,W53,Mar,Renata,Vireo M,Vireo M,13020
+2027-01-05,Enero,W53,Mar,Renata,Vireo M,Sport Kids,2490
+2027-01-05,Enero,W53,Mar,Lucía,Ardenne,Ardenne,26420
+2027-01-05,Enero,W53,Mar,Lucía,Ardenne,Ardenne Jr,5220
+2027-01-05,Enero,W53,Mar,Lucía,Ardenne,Vireo H,1890
+2027-01-05,Enero,W53,Mar,Emiliano,Ardenne,Ardenne,17610
+2027-01-05,Enero,W53,Mar,Emiliano,Ardenne,Ardenne Sport,1780
+2027-01-05,Enero,W53,Mar,Emiliano,Ardenne,Vireo M,3680
+2027-01-05,Enero,W53,Mar,Emiliano,Ardenne,Sport Kids,1390
+2027-01-05,Enero,W53,Mar,Mateo,Ardenne Jr,Ardenne Jr,6670
+2027-01-05,Enero,W53,Mar,Mateo,Ardenne Jr,Bolsas,950
+2027-01-05,Enero,W53,Mar,Andrés,Ardenne Sport,Ardenne Sport,7660
+2027-01-05,Enero,W53,Mar,Andrés,Ardenne Sport,Vireo M,1790
+2027-01-06,Enero,W53,Mié,Valeria,Vireo H,Ardenne,4010
+2027-01-06,Enero,W53,Mié,Valeria,Vireo H,Vireo H,33080
+2027-01-06,Enero,W53,Mié,Valeria,Vireo H,Vireo M,2380
+2027-01-06,Enero,W53,Mié,Daniela,Vireo H,Ardenne,6550
+2027-01-06,Enero,W53,Mié,Daniela,Vireo H,Vireo H,32500
+2027-01-06,Enero,W53,Mié,Santiago,Vireo M,Vireo M,23530
+2027-01-06,Enero,W53,Mié,Santiago,Vireo M,Sport Kids,3820
+2027-01-06,Enero,W53,Mié,Renata,Vireo M,Vireo H,3880
+2027-01-06,Enero,W53,Mié,Renata,Vireo M,Vireo M,17990
+2027-01-06,Enero,W53,Mié,Lucía,Ardenne,Ardenne,13080
+2027-01-06,Enero,W53,Mié,Lucía,Ardenne,Sport Kids,4010
+2027-01-06,Enero,W53,Mié,Mateo,Ardenne Jr,Ardenne,2400
+2027-01-06,Enero,W53,Mié,Mateo,Ardenne Jr,Ardenne Jr,8590
+2027-01-06,Enero,W53,Mié,Andrés,Ardenne Sport,Ardenne Jr,1160
+2027-01-06,Enero,W53,Mié,Andrés,Ardenne Sport,Ardenne Sport,4830
+2027-01-06,Enero,W53,Mié,Andrés,Ardenne Sport,Vireo H,610
+2027-01-07,Enero,W53,Jue,Valeria,Vireo H,Ardenne,5200
+2027-01-07,Enero,W53,Jue,Valeria,Vireo H,Ardenne Jr,2470
+2027-01-07,Enero,W53,Jue,Valeria,Vireo H,Vireo H,26880
+2027-01-07,Enero,W53,Jue,Valeria,Vireo H,Sport Kids,2340
+2027-01-07,Enero,W53,Jue,Daniela,Vireo H,Ardenne Jr,7340
+2027-01-07,Enero,W53,Jue,Daniela,Vireo H,Vireo H,46520
+2027-01-07,Enero,W53,Jue,Daniela,Vireo H,Vireo M,12470
+2027-01-07,Enero,W53,Jue,Daniela,Vireo H,Sport Kids,8640
+2027-01-07,Enero,W53,Jue,Santiago,Vireo M,Ardenne Jr,2080
+2027-01-07,Enero,W53,Jue,Santiago,Vireo M,Vireo M,26480
+2027-01-07,Enero,W53,Jue,Santiago,Vireo M,Sport Kids,5550
+2027-01-07,Enero,W53,Jue,Emiliano,Ardenne,Ardenne,26850
+2027-01-07,Enero,W53,Jue,Emiliano,Ardenne,Ardenne Sport,5010
+2027-01-07,Enero,W53,Jue,Emiliano,Ardenne,Vireo H,6070
+2027-01-07,Enero,W53,Jue,Emiliano,Ardenne,Bolsas,3080
+2027-01-07,Enero,W53,Jue,Mateo,Ardenne Jr,Ardenne Jr,8450
+2027-01-07,Enero,W53,Jue,Mateo,Ardenne Jr,Ardenne Sport,2800
+2027-01-07,Enero,W53,Jue,Mateo,Ardenne Jr,Vireo H,2820
+2027-01-07,Enero,W53,Jue,Mateo,Ardenne Jr,Sport Kids,2000
+2027-01-08,Enero,W01,Vie,Valeria,Vireo H,Ardenne Jr,9080
+2027-01-08,Enero,W01,Vie,Valeria,Vireo H,Vireo H,51420
+2027-01-08,Enero,W01,Vie,Valeria,Vireo H,Vireo M,14700
+2027-01-08,Enero,W01,Vie,Daniela,Vireo H,Ardenne Jr,9350
+2027-01-08,Enero,W01,Vie,Daniela,Vireo H,Vireo H,28930
+2027-01-08,Enero,W01,Vie,Daniela,Vireo H,Vireo M,6630
+2027-01-08,Enero,W01,Vie,Daniela,Vireo H,Sport Kids,8510
+2027-01-08,Enero,W01,Vie,Renata,Vireo M,Ardenne Jr,7180
+2027-01-08,Enero,W01,Vie,Renata,Vireo M,Vireo M,26780
+2027-01-08,Enero,W01,Vie,Renata,Vireo M,Sport Kids,3230
+2027-01-08,Enero,W01,Vie,Renata,Vireo M,Bolsas,4170
+2027-01-08,Enero,W01,Vie,Lucía,Ardenne,Ardenne,23400
+2027-01-08,Enero,W01,Vie,Lucía,Ardenne,Ardenne Jr,7720
+2027-01-08,Enero,W01,Vie,Lucía,Ardenne,Ardenne Sport,6170
+2027-01-08,Enero,W01,Vie,Lucía,Ardenne,Vireo M,6580
+2027-01-08,Enero,W01,Vie,Emiliano,Ardenne,Ardenne,36710
+2027-01-08,Enero,W01,Vie,Emiliano,Ardenne,Ardenne Sport,7100
+2027-01-08,Enero,W01,Vie,Emiliano,Ardenne,Sport Kids,6480
+2027-01-08,Enero,W01,Vie,Mateo,Ardenne Jr,Ardenne Jr,14540
+2027-01-08,Enero,W01,Vie,Mateo,Ardenne Jr,Vireo H,3310
+2027-01-08,Enero,W01,Vie,Mateo,Ardenne Jr,Bolsas,2580
+2027-01-08,Enero,W01,Vie,Andrés,Ardenne Sport,Ardenne Sport,17290
+2027-01-08,Enero,W01,Vie,Andrés,Ardenne Sport,Bolsas,3690
+2027-01-09,Enero,W01,Sáb,Valeria,Vireo H,Ardenne Jr,16110
+2027-01-09,Enero,W01,Sáb,Valeria,Vireo H,Vireo H,74450
+2027-01-09,Enero,W01,Sáb,Valeria,Vireo H,Sport Kids,8200
+2027-01-09,Enero,W01,Sáb,Valeria,Vireo H,Bolsas,2500
+2027-01-09,Enero,W01,Sáb,Daniela,Vireo H,Ardenne,11270
+2027-01-09,Enero,W01,Sáb,Daniela,Vireo H,Vireo H,48530
+2027-01-09,Enero,W01,Sáb,Daniela,Vireo H,Vireo M,10640
+2027-01-09,Enero,W01,Sáb,Daniela,Vireo H,Sport Kids,14240
+2027-01-09,Enero,W01,Sáb,Santiago,Vireo M,Vireo M,34350
+2027-01-09,Enero,W01,Sáb,Santiago,Vireo M,Sport Kids,7730
+2027-01-09,Enero,W01,Sáb,Santiago,Vireo M,Bolsas,7320
+2027-01-09,Enero,W01,Sáb,Renata,Vireo M,Ardenne,4580
+2027-01-09,Enero,W01,Sáb,Renata,Vireo M,Ardenne Jr,5150
+2027-01-09,Enero,W01,Sáb,Renata,Vireo M,Vireo M,19520
+2027-01-09,Enero,W01,Sáb,Lucía,Ardenne,Ardenne,36650
+2027-01-09,Enero,W01,Sáb,Lucía,Ardenne,Ardenne Jr,8490
+2027-01-09,Enero,W01,Sáb,Lucía,Ardenne,Sport Kids,3730
+2027-01-09,Enero,W01,Sáb,Emiliano,Ardenne,Ardenne,28830
+2027-01-09,Enero,W01,Sáb,Emiliano,Ardenne,Ardenne Sport,2110
+2027-01-09,Enero,W01,Sáb,Emiliano,Ardenne,Vireo M,7640
+2027-01-09,Enero,W01,Sáb,Mateo,Ardenne Jr,Ardenne Jr,17850
+2027-01-09,Enero,W01,Sáb,Mateo,Ardenne Jr,Vireo H,4630
+2027-01-09,Enero,W01,Sáb,Mateo,Ardenne Jr,Vireo M,5640
+2027-01-09,Enero,W01,Sáb,Mateo,Ardenne Jr,Sport Kids,2940
+2027-01-09,Enero,W01,Sáb,Andrés,Ardenne Sport,Ardenne,1810
+2027-01-09,Enero,W01,Sáb,Andrés,Ardenne Sport,Ardenne Jr,5590
+2027-01-09,Enero,W01,Sáb,Andrés,Ardenne Sport,Ardenne Sport,19180
+2027-01-09,Enero,W01,Sáb,Andrés,Ardenne Sport,Bolsas,6660
+2027-01-10,Enero,W01,Dom,Daniela,Vireo H,Ardenne Sport,7590
+2027-01-10,Enero,W01,Dom,Daniela,Vireo H,Vireo H,40600
+2027-01-10,Enero,W01,Dom,Santiago,Vireo M,Vireo M,36690
+2027-01-10,Enero,W01,Dom,Santiago,Vireo M,Bolsas,3800
+2027-01-10,Enero,W01,Dom,Renata,Vireo M,Ardenne Jr,3550
+2027-01-10,Enero,W01,Dom,Renata,Vireo M,Ardenne Sport,10380
+2027-01-10,Enero,W01,Dom,Renata,Vireo M,Vireo M,34640
+2027-01-10,Enero,W01,Dom,Renata,Vireo M,Sport Kids,7790
+2027-01-10,Enero,W01,Dom,Lucía,Ardenne,Ardenne,37960
+2027-01-10,Enero,W01,Dom,Lucía,Ardenne,Ardenne Sport,6050
+2027-01-10,Enero,W01,Dom,Lucía,Ardenne,Sport Kids,10250
+2027-01-10,Enero,W01,Dom,Lucía,Ardenne,Bolsas,5530
+2027-01-10,Enero,W01,Dom,Emiliano,Ardenne,Ardenne,18420
+2027-01-10,Enero,W01,Dom,Emiliano,Ardenne,Ardenne Jr,6010
+2027-01-10,Enero,W01,Dom,Emiliano,Ardenne,Vireo M,4750
+2027-01-10,Enero,W01,Dom,Emiliano,Ardenne,Bolsas,3190
+2027-01-10,Enero,W01,Dom,Andrés,Ardenne Sport,Ardenne Sport,8460
+2027-01-10,Enero,W01,Dom,Andrés,Ardenne Sport,Vireo M,1970
+2027-01-10,Enero,W01,Dom,Andrés,Ardenne Sport,Sport Kids,2790
+2027-01-11,Enero,W01,Lun,Valeria,Vireo H,Ardenne Sport,5860
+2027-01-11,Enero,W01,Lun,Valeria,Vireo H,Vireo H,23950
+2027-01-11,Enero,W01,Lun,Daniela,Vireo H,Ardenne,4290
+2027-01-11,Enero,W01,Lun,Daniela,Vireo H,Vireo H,22710
+2027-01-11,Enero,W01,Lun,Daniela,Vireo H,Sport Kids,3310
+2027-01-11,Enero,W01,Lun,Santiago,Vireo M,Ardenne,2910
+2027-01-11,Enero,W01,Lun,Santiago,Vireo M,Ardenne Sport,5560
+2027-01-11,Enero,W01,Lun,Santiago,Vireo M,Vireo H,1710
+2027-01-11,Enero,W01,Lun,Santiago,Vireo M,Vireo M,17400
+2027-01-11,Enero,W01,Lun,Renata,Vireo M,Ardenne,3300
+2027-01-11,Enero,W01,Lun,Renata,Vireo M,Vireo H,2630
+2027-01-11,Enero,W01,Lun,Renata,Vireo M,Vireo M,19560
+2027-01-11,Enero,W01,Lun,Lucía,Ardenne,Ardenne,10510
+2027-01-11,Enero,W01,Lun,Lucía,Ardenne,Ardenne Sport,2400
+2027-01-11,Enero,W01,Lun,Lucía,Ardenne,Vireo H,2600
+2027-01-11,Enero,W01,Lun,Lucía,Ardenne,Bolsas,1730
+2027-01-11,Enero,W01,Lun,Emiliano,Ardenne,Ardenne,11500
+2027-01-11,Enero,W01,Lun,Emiliano,Ardenne,Ardenne Jr,950
+2027-01-11,Enero,W01,Lun,Emiliano,Ardenne,Ardenne Sport,1390
+2027-01-11,Enero,W01,Lun,Emiliano,Ardenne,Sport Kids,1860
+2027-01-11,Enero,W01,Lun,Mateo,Ardenne Jr,Ardenne,1620
+2027-01-11,Enero,W01,Lun,Mateo,Ardenne Jr,Ardenne Jr,8650
+2027-01-11,Enero,W01,Lun,Andrés,Ardenne Sport,Ardenne Jr,1300
+2027-01-11,Enero,W01,Lun,Andrés,Ardenne Sport,Ardenne Sport,5020
+2027-01-11,Enero,W01,Lun,Andrés,Ardenne Sport,Bolsas,440
+2027-01-12,Enero,W01,Mar,Valeria,Vireo H,Ardenne,5800
+2027-01-12,Enero,W01,Mar,Valeria,Vireo H,Ardenne Jr,6960
+2027-01-12,Enero,W01,Mar,Valeria,Vireo H,Vireo H,22550
+2027-01-12,Enero,W01,Mar,Valeria,Vireo H,Sport Kids,4590
+2027-01-12,Enero,W01,Mar,Santiago,Vireo M,Ardenne,2810
+2027-01-12,Enero,W01,Mar,Santiago,Vireo M,Ardenne Jr,2900
+2027-01-12,Enero,W01,Mar,Santiago,Vireo M,Vireo M,9250
+2027-01-12,Enero,W01,Mar,Santiago,Vireo M,Sport Kids,1280
+2027-01-12,Enero,W01,Mar,Renata,Vireo M,Ardenne,2240
+2027-01-12,Enero,W01,Mar,Renata,Vireo M,Ardenne Sport,1770
+2027-01-12,Enero,W01,Mar,Renata,Vireo M,Vireo M,11880
+2027-01-12,Enero,W01,Mar,Renata,Vireo M,Bolsas,2970
+2027-01-12,Enero,W01,Mar,Lucía,Ardenne,Ardenne,19230
+2027-01-12,Enero,W01,Mar,Lucía,Ardenne,Ardenne Jr,1870
+2027-01-12,Enero,W01,Mar,Lucía,Ardenne,Vireo H,2230
+2027-01-12,Enero,W01,Mar,Lucía,Ardenne,Sport Kids,3360
+2027-01-12,Enero,W01,Mar,Mateo,Ardenne Jr,Ardenne,1260
+2027-01-12,Enero,W01,Mar,Mateo,Ardenne Jr,Ardenne Jr,4250
+2027-01-12,Enero,W01,Mar,Mateo,Ardenne Jr,Ardenne Sport,1220
+2027-01-12,Enero,W01,Mar,Andrés,Ardenne Sport,Ardenne,1490
+2027-01-12,Enero,W01,Mar,Andrés,Ardenne Sport,Ardenne Sport,5850
+2027-01-12,Enero,W01,Mar,Andrés,Ardenne Sport,Sport Kids,640
+2027-01-12,Enero,W01,Mar,Andrés,Ardenne Sport,Bolsas,1470
+2027-01-13,Enero,W01,Mié,Valeria,Vireo H,Ardenne Jr,2840
+2027-01-13,Enero,W01,Mié,Valeria,Vireo H,Vireo H,19410
+2027-01-13,Enero,W01,Mié,Valeria,Vireo H,Vireo M,2930
+2027-01-13,Enero,W01,Mié,Valeria,Vireo H,Sport Kids,3050
+2027-01-13,Enero,W01,Mié,Daniela,Vireo H,Ardenne Sport,5360
+2027-01-13,Enero,W01,Mié,Daniela,Vireo H,Vireo H,22130
+2027-01-13,Enero,W01,Mié,Daniela,Vireo H,Vireo M,5770
+2027-01-13,Enero,W01,Mié,Santiago,Vireo M,Ardenne,2110
+2027-01-13,Enero,W01,Mié,Santiago,Vireo M,Ardenne Jr,2480
+2027-01-13,Enero,W01,Mié,Santiago,Vireo M,Vireo M,8360
+2027-01-13,Enero,W01,Mié,Santiago,Vireo M,Bolsas,1430
+2027-01-13,Enero,W01,Mié,Emiliano,Ardenne,Ardenne,21070
+2027-01-13,Enero,W01,Mié,Emiliano,Ardenne,Vireo H,2720
+2027-01-13,Enero,W01,Mié,Mateo,Ardenne Jr,Ardenne Jr,12340
+2027-01-13,Enero,W01,Mié,Mateo,Ardenne Jr,Vireo H,1510
+2027-01-14,Enero,W01,Jue,Valeria,Vireo H,Ardenne,2940
+2027-01-14,Enero,W01,Jue,Valeria,Vireo H,Ardenne Jr,5820
+2027-01-14,Enero,W01,Jue,Valeria,Vireo H,Vireo H,22740
+2027-01-14,Enero,W01,Jue,Valeria,Vireo H,Vireo M,5210
+2027-01-14,Enero,W01,Jue,Santiago,Vireo M,Ardenne Jr,3230
+2027-01-14,Enero,W01,Jue,Santiago,Vireo M,Vireo H,3390
+2027-01-14,Enero,W01,Jue,Santiago,Vireo M,Vireo M,11310
+2027-01-14,Enero,W01,Jue,Santiago,Vireo M,Bolsas,1660
+2027-01-14,Enero,W01,Jue,Renata,Vireo M,Ardenne Jr,4530
+2027-01-14,Enero,W01,Jue,Renata,Vireo M,Vireo M,18800
+2027-01-14,Enero,W01,Jue,Lucía,Ardenne,Ardenne,17030
+2027-01-14,Enero,W01,Jue,Lucía,Ardenne,Vireo H,4430
+2027-01-14,Enero,W01,Jue,Lucía,Ardenne,Sport Kids,1360
+2027-01-14,Enero,W01,Jue,Emiliano,Ardenne,Ardenne,31020
+2027-01-14,Enero,W01,Jue,Emiliano,Ardenne,Ardenne Sport,4660
+2027-01-14,Enero,W01,Jue,Emiliano,Ardenne,Sport Kids,8570
+2027-01-14,Enero,W01,Jue,Emiliano,Ardenne,Bolsas,6070
+2027-01-14,Enero,W01,Jue,Mateo,Ardenne Jr,Ardenne Jr,17310
+2027-01-14,Enero,W01,Jue,Mateo,Ardenne Jr,Vireo H,2910
+2027-01-14,Enero,W01,Jue,Andrés,Ardenne Sport,Ardenne Sport,14890
+2027-01-14,Enero,W01,Jue,Andrés,Ardenne Sport,Vireo M,3250
+2027-01-15,Enero,W02,Vie,Valeria,Vireo H,Ardenne Jr,19420
+2027-01-15,Enero,W02,Vie,Valeria,Vireo H,Vireo H,58640
+2027-01-15,Enero,W02,Vie,Daniela,Vireo H,Vireo H,60450
+2027-01-15,Enero,W02,Vie,Daniela,Vireo H,Vireo M,16220
+2027-01-15,Enero,W02,Vie,Renata,Vireo M,Ardenne,3340
+2027-01-15,Enero,W02,Vie,Renata,Vireo M,Vireo M,24000
+2027-01-15,Enero,W02,Vie,Renata,Vireo M,Sport Kids,7500
+2027-01-15,Enero,W02,Vie,Lucía,Ardenne,Ardenne,35010
+2027-01-15,Enero,W02,Vie,Lucía,Ardenne,Ardenne Sport,5440
+2027-01-15,Enero,W02,Vie,Lucía,Ardenne,Vireo H,7230
+2027-01-15,Enero,W02,Vie,Lucía,Ardenne,Bolsas,2670
+2027-01-15,Enero,W02,Vie,Emiliano,Ardenne,Ardenne,42140
+2027-01-15,Enero,W02,Vie,Emiliano,Ardenne,Bolsas,4780
+2027-01-15,Enero,W02,Vie,Mateo,Ardenne Jr,Ardenne Jr,11920
+2027-01-15,Enero,W02,Vie,Mateo,Ardenne Jr,Ardenne Sport,2830
+2027-01-15,Enero,W02,Vie,Mateo,Ardenne Jr,Bolsas,2190
+2027-01-15,Enero,W02,Vie,Andrés,Ardenne Sport,Ardenne,2540
+2027-01-15,Enero,W02,Vie,Andrés,Ardenne Sport,Ardenne Sport,12320
+2027-01-15,Enero,W02,Vie,Andrés,Ardenne Sport,Bolsas,3540
+2027-01-16,Enero,W02,Sáb,Daniela,Vireo H,Ardenne Jr,19630
+2027-01-16,Enero,W02,Sáb,Daniela,Vireo H,Vireo H,75610
+2027-01-16,Enero,W02,Sáb,Daniela,Vireo H,Bolsas,1810
+2027-01-16,Enero,W02,Sáb,Santiago,Vireo M,Ardenne,9740
+2027-01-16,Enero,W02,Sáb,Santiago,Vireo M,Ardenne Sport,7710
+2027-01-16,Enero,W02,Sáb,Santiago,Vireo M,Vireo M,27030
+2027-01-16,Enero,W02,Sáb,Renata,Vireo M,Ardenne,9330
+2027-01-16,Enero,W02,Sáb,Renata,Vireo M,Vireo M,26750
+2027-01-16,Enero,W02,Sáb,Renata,Vireo M,Sport Kids,2750
+2027-01-16,Enero,W02,Sáb,Renata,Vireo M,Bolsas,4550
+2027-01-16,Enero,W02,Sáb,Lucía,Ardenne,Ardenne,36510
+2027-01-16,Enero,W02,Sáb,Lucía,Ardenne,Vireo M,13260
+2027-01-16,Enero,W02,Sáb,Emiliano,Ardenne,Ardenne,62040
+2027-01-16,Enero,W02,Sáb,Emiliano,Ardenne,Ardenne Jr,16890
+2027-01-16,Enero,W02,Sáb,Emiliano,Ardenne,Ardenne Sport,9600
+2027-01-16,Enero,W02,Sáb,Andrés,Ardenne Sport,Ardenne Sport,20040
+2027-01-16,Enero,W02,Sáb,Andrés,Ardenne Sport,Vireo H,2130
+2027-01-17,Enero,W02,Dom,Valeria,Vireo H,Vireo H,34470
+2027-01-17,Enero,W02,Dom,Valeria,Vireo H,Vireo M,10290
+2027-01-17,Enero,W02,Dom,Valeria,Vireo H,Bolsas,2140
+2027-01-17,Enero,W02,Dom,Daniela,Vireo H,Ardenne,6320
+2027-01-17,Enero,W02,Dom,Daniela,Vireo H,Vireo H,81620
+2027-01-17,Enero,W02,Dom,Daniela,Vireo H,Bolsas,5460
+2027-01-17,Enero,W02,Dom,Santiago,Vireo M,Ardenne Jr,6240
+2027-01-17,Enero,W02,Dom,Santiago,Vireo M,Vireo H,8210
+2027-01-17,Enero,W02,Dom,Santiago,Vireo M,Vireo M,30960
+2027-01-17,Enero,W02,Dom,Renata,Vireo M,Ardenne Sport,5220
+2027-01-17,Enero,W02,Dom,Renata,Vireo M,Vireo M,31190
+2027-01-17,Enero,W02,Dom,Lucía,Ardenne,Ardenne,41740
+2027-01-17,Enero,W02,Dom,Lucía,Ardenne,Ardenne Sport,6960
+2027-01-17,Enero,W02,Dom,Lucía,Ardenne,Vireo H,7360
+2027-01-17,Enero,W02,Dom,Lucía,Ardenne,Vireo M,4960
+2027-01-17,Enero,W02,Dom,Emiliano,Ardenne,Ardenne,35660
+2027-01-17,Enero,W02,Dom,Emiliano,Ardenne,Vireo M,6960
+2027-01-17,Enero,W02,Dom,Mateo,Ardenne Jr,Ardenne Jr,8010
+2027-01-17,Enero,W02,Dom,Mateo,Ardenne Jr,Ardenne Sport,1960
+2027-01-17,Enero,W02,Dom,Mateo,Ardenne Jr,Vireo H,1470
+2027-01-17,Enero,W02,Dom,Mateo,Ardenne Jr,Bolsas,1660
+2027-01-17,Enero,W02,Dom,Andrés,Ardenne Sport,Ardenne Sport,17680
+2027-01-17,Enero,W02,Dom,Andrés,Ardenne Sport,Vireo M,2720
+2027-01-17,Enero,W02,Dom,Andrés,Ardenne Sport,Sport Kids,2130
+2027-01-18,Enero,W02,Lun,Valeria,Vireo H,Ardenne,4720
+2027-01-18,Enero,W02,Lun,Valeria,Vireo H,Ardenne Jr,6280
+2027-01-18,Enero,W02,Lun,Valeria,Vireo H,Vireo H,21190
+2027-01-18,Enero,W02,Lun,Daniela,Vireo H,Ardenne Sport,5720
+2027-01-18,Enero,W02,Lun,Daniela,Vireo H,Vireo H,17060
+2027-01-18,Enero,W02,Lun,Daniela,Vireo H,Sport Kids,5440
+2027-01-18,Enero,W02,Lun,Daniela,Vireo H,Bolsas,2400
+2027-01-18,Enero,W02,Lun,Santiago,Vireo M,Ardenne,3840
+2027-01-18,Enero,W02,Lun,Santiago,Vireo M,Vireo M,10360
+2027-01-18,Enero,W02,Lun,Santiago,Vireo M,Bolsas,3230
+2027-01-18,Enero,W02,Lun,Renata,Vireo M,Ardenne Jr,3430
+2027-01-18,Enero,W02,Lun,Renata,Vireo M,Vireo M,18670
+2027-01-18,Enero,W02,Lun,Renata,Vireo M,Sport Kids,5120
+2027-01-18,Enero,W02,Lun,Lucía,Ardenne,Ardenne,23200
+2027-01-18,Enero,W02,Lun,Lucía,Ardenne,Ardenne Jr,4850
+2027-01-18,Enero,W02,Lun,Lucía,Ardenne,Ardenne Sport,4910
+2027-01-18,Enero,W02,Lun,Mateo,Ardenne Jr,Ardenne Jr,9330
+2027-01-18,Enero,W02,Lun,Mateo,Ardenne Jr,Ardenne Sport,2400
+2027-01-18,Enero,W02,Lun,Andrés,Ardenne Sport,Ardenne Sport,7220
+2027-01-18,Enero,W02,Lun,Andrés,Ardenne Sport,Sport Kids,940
+2027-01-19,Enero,W02,Mar,Valeria,Vireo H,Ardenne,4560
+2027-01-19,Enero,W02,Mar,Valeria,Vireo H,Ardenne Jr,3860
+2027-01-19,Enero,W02,Mar,Valeria,Vireo H,Vireo H,24100
+2027-01-19,Enero,W02,Mar,Valeria,Vireo H,Vireo M,7180
+2027-01-19,Enero,W02,Mar,Daniela,Vireo H,Vireo H,23860
+2027-01-19,Enero,W02,Mar,Daniela,Vireo H,Vireo M,5780
+2027-01-19,Enero,W02,Mar,Daniela,Vireo H,Sport Kids,6920
+2027-01-19,Enero,W02,Mar,Santiago,Vireo M,Ardenne,2370
+2027-01-19,Enero,W02,Mar,Santiago,Vireo M,Ardenne Sport,2310
+2027-01-19,Enero,W02,Mar,Santiago,Vireo M,Vireo M,18280
+2027-01-19,Enero,W02,Mar,Santiago,Vireo M,Sport Kids,4070
+2027-01-19,Enero,W02,Mar,Emiliano,Ardenne,Ardenne,20300
+2027-01-19,Enero,W02,Mar,Emiliano,Ardenne,Bolsas,5690
+2027-01-19,Enero,W02,Mar,Mateo,Ardenne Jr,Ardenne Jr,6900
+2027-01-19,Enero,W02,Mar,Mateo,Ardenne Jr,Ardenne Sport,1430
+2027-01-19,Enero,W02,Mar,Mateo,Ardenne Jr,Vireo H,1300
+2027-01-19,Enero,W02,Mar,Mateo,Ardenne Jr,Vireo M,1770
+2027-01-20,Enero,W02,Mié,Valeria,Vireo H,Ardenne,12540
+2027-01-20,Enero,W02,Mié,Valeria,Vireo H,Ardenne Jr,4880
+2027-01-20,Enero,W02,Mié,Valeria,Vireo H,Vireo H,33960
+2027-01-20,Enero,W02,Mié,Renata,Vireo M,Ardenne Sport,3870
+2027-01-20,Enero,W02,Mié,Renata,Vireo M,Vireo M,15060
+2027-01-20,Enero,W02,Mié,Renata,Vireo M,Sport Kids,1090
+2027-01-20,Enero,W02,Mié,Lucía,Ardenne,Ardenne,13650
+2027-01-20,Enero,W02,Mié,Lucía,Ardenne,Vireo M,3920
+2027-01-20,Enero,W02,Mié,Lucía,Ardenne,Sport Kids,3200
+2027-01-20,Enero,W02,Mié,Emiliano,Ardenne,Ardenne,14430
+2027-01-20,Enero,W02,Mié,Emiliano,Ardenne,Ardenne Jr,3230
+2027-01-20,Enero,W02,Mié,Emiliano,Ardenne,Bolsas,2170
+2027-01-20,Enero,W02,Mié,Mateo,Ardenne Jr,Ardenne,1270
+2027-01-20,Enero,W02,Mié,Mateo,Ardenne Jr,Ardenne Jr,3710
+2027-01-20,Enero,W02,Mié,Mateo,Ardenne Jr,Sport Kids,1400
+2027-01-20,Enero,W02,Mié,Andrés,Ardenne Sport,Ardenne Jr,440
+2027-01-20,Enero,W02,Mié,Andrés,Ardenne Sport,Ardenne Sport,4700
+2027-01-20,Enero,W02,Mié,Andrés,Ardenne Sport,Sport Kids,890
+2027-01-21,Enero,W02,Jue,Valeria,Vireo H,Ardenne,6820
+2027-01-21,Enero,W02,Jue,Valeria,Vireo H,Ardenne Jr,4450
+2027-01-21,Enero,W02,Jue,Valeria,Vireo H,Vireo H,26770
+2027-01-21,Enero,W02,Jue,Valeria,Vireo H,Vireo M,5230
+2027-01-21,Enero,W02,Jue,Daniela,Vireo H,Vireo H,46240
+2027-01-21,Enero,W02,Jue,Daniela,Vireo H,Sport Kids,12580
+2027-01-21,Enero,W02,Jue,Renata,Vireo M,Vireo M,20190
+2027-01-21,Enero,W02,Jue,Renata,Vireo M,Sport Kids,6080
+2027-01-21,Enero,W02,Jue,Lucía,Ardenne,Ardenne,38640
+2027-01-21,Enero,W02,Jue,Lucía,Ardenne,Bolsas,4790
+2027-01-21,Enero,W02,Jue,Emiliano,Ardenne,Ardenne,16900
+2027-01-21,Enero,W02,Jue,Emiliano,Ardenne,Vireo H,6240
+2027-01-21,Enero,W02,Jue,Emiliano,Ardenne,Sport Kids,5940
+2027-01-21,Enero,W02,Jue,Emiliano,Ardenne,Bolsas,5010
+2027-01-21,Enero,W02,Jue,Mateo,Ardenne Jr,Ardenne Jr,15320
+2027-01-21,Enero,W02,Jue,Mateo,Ardenne Jr,Sport Kids,3820
+2027-01-21,Enero,W02,Jue,Andrés,Ardenne Sport,Ardenne Jr,1660
+2027-01-21,Enero,W02,Jue,Andrés,Ardenne Sport,Ardenne Sport,8690
+2027-01-21,Enero,W02,Jue,Andrés,Ardenne Sport,Vireo H,2300
+2027-01-22,Enero,W03,Vie,Valeria,Vireo H,Ardenne Jr,6010
+2027-01-22,Enero,W03,Vie,Valeria,Vireo H,Ardenne Sport,8100
+2027-01-22,Enero,W03,Vie,Valeria,Vireo H,Vireo H,78520
+2027-01-22,Enero,W03,Vie,Valeria,Vireo H,Sport Kids,6860
+2027-01-22,Enero,W03,Vie,Daniela,Vireo H,Ardenne,9350
+2027-01-22,Enero,W03,Vie,Daniela,Vireo H,Vireo H,95340
+2027-01-22,Enero,W03,Vie,Santiago,Vireo M,Vireo M,31670
+2027-01-22,Enero,W03,Vie,Santiago,Vireo M,Sport Kids,4660
+2027-01-22,Enero,W03,Vie,Renata,Vireo M,Ardenne Jr,4420
+2027-01-22,Enero,W03,Vie,Renata,Vireo M,Vireo H,6080
+2027-01-22,Enero,W03,Vie,Renata,Vireo M,Vireo M,24590
+2027-01-22,Enero,W03,Vie,Renata,Vireo M,Sport Kids,1600
+2027-01-22,Enero,W03,Vie,Lucía,Ardenne,Ardenne,27910
+2027-01-22,Enero,W03,Vie,Lucía,Ardenne,Ardenne Jr,3280
+2027-01-22,Enero,W03,Vie,Lucía,Ardenne,Vireo H,9290
+2027-01-22,Enero,W03,Vie,Lucía,Ardenne,Sport Kids,9870
+2027-01-22,Enero,W03,Vie,Emiliano,Ardenne,Ardenne,36350
+2027-01-22,Enero,W03,Vie,Emiliano,Ardenne,Ardenne Sport,9520
+2027-01-22,Enero,W03,Vie,Mateo,Ardenne Jr,Ardenne,1960
+2027-01-22,Enero,W03,Vie,Mateo,Ardenne Jr,Ardenne Jr,12460
+2027-01-22,Enero,W03,Vie,Mateo,Ardenne Jr,Ardenne Sport,3760
+2027-01-22,Enero,W03,Vie,Mateo,Ardenne Jr,Vireo M,3940
+2027-01-22,Enero,W03,Vie,Andrés,Ardenne Sport,Ardenne Sport,15650
+2027-01-22,Enero,W03,Vie,Andrés,Ardenne Sport,Bolsas,1300
+2027-01-23,Enero,W03,Sáb,Daniela,Vireo H,Ardenne,15010
+2027-01-23,Enero,W03,Sáb,Daniela,Vireo H,Vireo H,85100
+2027-01-23,Enero,W03,Sáb,Santiago,Vireo M,Ardenne Sport,3870
+2027-01-23,Enero,W03,Sáb,Santiago,Vireo M,Vireo M,47280
+2027-01-23,Enero,W03,Sáb,Santiago,Vireo M,Bolsas,2000
+2027-01-23,Enero,W03,Sáb,Renata,Vireo M,Ardenne Jr,9040
+2027-01-23,Enero,W03,Sáb,Renata,Vireo M,Ardenne Sport,8160
+2027-01-23,Enero,W03,Sáb,Renata,Vireo M,Vireo M,30200
+2027-01-23,Enero,W03,Sáb,Renata,Vireo M,Bolsas,3840
+2027-01-23,Enero,W03,Sáb,Lucía,Ardenne,Ardenne,53640
+2027-01-23,Enero,W03,Sáb,Lucía,Ardenne,Vireo H,15790
+2027-01-23,Enero,W03,Sáb,Lucía,Ardenne,Sport Kids,14320
+2027-01-23,Enero,W03,Sáb,Emiliano,Ardenne,Ardenne,47180
+2027-01-23,Enero,W03,Sáb,Emiliano,Ardenne,Ardenne Jr,9530
+2027-01-23,Enero,W03,Sáb,Emiliano,Ardenne,Ardenne Sport,11740
+2027-01-23,Enero,W03,Sáb,Emiliano,Ardenne,Bolsas,5480
+2027-01-23,Enero,W03,Sáb,Andrés,Ardenne Sport,Ardenne Jr,3610
+2027-01-23,Enero,W03,Sáb,Andrés,Ardenne Sport,Ardenne Sport,16160
+2027-01-23,Enero,W03,Sáb,Andrés,Ardenne Sport,Vireo H,4080
+2027-01-23,Enero,W03,Sáb,Andrés,Ardenne Sport,Sport Kids,4100
+2027-01-24,Enero,W03,Dom,Valeria,Vireo H,Vireo H,57320
+2027-01-24,Enero,W03,Dom,Valeria,Vireo H,Bolsas,8250
+2027-01-24,Enero,W03,Dom,Daniela,Vireo H,Ardenne,10020
+2027-01-24,Enero,W03,Dom,Daniela,Vireo H,Ardenne Sport,10220
+2027-01-24,Enero,W03,Dom,Daniela,Vireo H,Vireo H,27240
+2027-01-24,Enero,W03,Dom,Daniela,Vireo H,Sport Kids,6370
+2027-01-24,Enero,W03,Dom,Santiago,Vireo M,Ardenne Sport,2180
+2027-01-24,Enero,W03,Dom,Santiago,Vireo M,Vireo M,17670
+2027-01-24,Enero,W03,Dom,Santiago,Vireo M,Bolsas,4860
+2027-01-24,Enero,W03,Dom,Renata,Vireo M,Vireo H,6350
+2027-01-24,Enero,W03,Dom,Renata,Vireo M,Vireo M,22950
+2027-01-24,Enero,W03,Dom,Renata,Vireo M,Sport Kids,7240
+2027-01-24,Enero,W03,Dom,Renata,Vireo M,Bolsas,4670
+2027-01-24,Enero,W03,Dom,Lucía,Ardenne,Ardenne,47140
+2027-01-24,Enero,W03,Dom,Lucía,Ardenne,Vireo H,11790
+2027-01-24,Enero,W03,Dom,Lucía,Ardenne,Bolsas,6960
+2027-01-24,Enero,W03,Dom,Mateo,Ardenne Jr,Ardenne,2560
+2027-01-24,Enero,W03,Dom,Mateo,Ardenne Jr,Ardenne Jr,14980
+2027-01-24,Enero,W03,Dom,Mateo,Ardenne Jr,Vireo M,1300
+2027-01-24,Enero,W03,Dom,Andrés,Ardenne Sport,Ardenne Jr,3480
+2027-01-24,Enero,W03,Dom,Andrés,Ardenne Sport,Ardenne Sport,11610
+2027-01-24,Enero,W03,Dom,Andrés,Ardenne Sport,Sport Kids,2070
+2027-01-25,Enero,W03,Lun,Valeria,Vireo H,Ardenne,3200
+2027-01-25,Enero,W03,Lun,Valeria,Vireo H,Ardenne Jr,5390
+2027-01-25,Enero,W03,Lun,Valeria,Vireo H,Vireo H,29670
+2027-01-25,Enero,W03,Lun,Valeria,Vireo H,Bolsas,3730
+2027-01-25,Enero,W03,Lun,Daniela,Vireo H,Ardenne Sport,3120
+2027-01-25,Enero,W03,Lun,Daniela,Vireo H,Vireo H,23460
+2027-01-25,Enero,W03,Lun,Daniela,Vireo H,Bolsas,3710
+2027-01-25,Enero,W03,Lun,Emiliano,Ardenne,Ardenne,12020
+2027-01-25,Enero,W03,Lun,Emiliano,Ardenne,Ardenne Sport,2810
+2027-01-25,Enero,W03,Lun,Mateo,Ardenne Jr,Ardenne Jr,3970
+2027-01-25,Enero,W03,Lun,Mateo,Ardenne Jr,Ardenne Sport,1090
+2027-01-25,Enero,W03,Lun,Mateo,Ardenne Jr,Vireo M,1320
+2027-01-26,Enero,W03,Mar,Valeria,Vireo H,Ardenne,6250
+2027-01-26,Enero,W03,Mar,Valeria,Vireo H,Ardenne Sport,4440
+2027-01-26,Enero,W03,Mar,Valeria,Vireo H,Vireo H,34930
+2027-01-26,Enero,W03,Mar,Valeria,Vireo H,Vireo M,2810
+2027-01-26,Enero,W03,Mar,Santiago,Vireo M,Ardenne,5760
+2027-01-26,Enero,W03,Mar,Santiago,Vireo M,Vireo M,20240
+2027-01-26,Enero,W03,Mar,Santiago,Vireo M,Sport Kids,2630
+2027-01-26,Enero,W03,Mar,Renata,Vireo M,Ardenne Jr,690
+2027-01-26,Enero,W03,Mar,Renata,Vireo M,Ardenne Sport,2140
+2027-01-26,Enero,W03,Mar,Renata,Vireo M,Vireo M,10350
+2027-01-26,Enero,W03,Mar,Renata,Vireo M,Bolsas,1850
+2027-01-26,Enero,W03,Mar,Lucía,Ardenne,Ardenne,21800
+2027-01-26,Enero,W03,Mar,Lucía,Ardenne,Ardenne Sport,3040
+2027-01-26,Enero,W03,Mar,Lucía,Ardenne,Sport Kids,3360
+2027-01-26,Enero,W03,Mar,Lucía,Ardenne,Bolsas,2750
+2027-01-26,Enero,W03,Mar,Emiliano,Ardenne,Ardenne,13150
+2027-01-26,Enero,W03,Mar,Emiliano,Ardenne,Ardenne Sport,2760
+2027-01-26,Enero,W03,Mar,Emiliano,Ardenne,Vireo M,3450
+2027-01-26,Enero,W03,Mar,Emiliano,Ardenne,Bolsas,2310
+2027-01-26,Enero,W03,Mar,Mateo,Ardenne Jr,Ardenne Jr,12330
+2027-01-26,Enero,W03,Mar,Mateo,Ardenne Jr,Bolsas,1760
+2027-01-26,Enero,W03,Mar,Andrés,Ardenne Sport,Ardenne Jr,1250
+2027-01-26,Enero,W03,Mar,Andrés,Ardenne Sport,Ardenne Sport,8270
+2027-01-27,Enero,W03,Mié,Valeria,Vireo H,Ardenne Sport,3850
+2027-01-27,Enero,W03,Mié,Valeria,Vireo H,Vireo H,22880
+2027-01-27,Enero,W03,Mié,Valeria,Vireo H,Vireo M,4650
+2027-01-27,Enero,W03,Mié,Valeria,Vireo H,Bolsas,3310
+2027-01-27,Enero,W03,Mié,Daniela,Vireo H,Ardenne Jr,2390
+2027-01-27,Enero,W03,Mié,Daniela,Vireo H,Ardenne Sport,2820
+2027-01-27,Enero,W03,Mié,Daniela,Vireo H,Vireo H,26040
+2027-01-27,Enero,W03,Mié,Daniela,Vireo H,Sport Kids,3490
+2027-01-27,Enero,W03,Mié,Renata,Vireo M,Ardenne,5320
+2027-01-27,Enero,W03,Mié,Renata,Vireo M,Vireo M,20940
+2027-01-27,Enero,W03,Mié,Lucía,Ardenne,Ardenne,17890
+2027-01-27,Enero,W03,Mié,Lucía,Ardenne,Ardenne Jr,3770
+2027-01-27,Enero,W03,Mié,Lucía,Ardenne,Bolsas,1990
+2027-01-27,Enero,W03,Mié,Emiliano,Ardenne,Ardenne,18070
+2027-01-27,Enero,W03,Mié,Emiliano,Ardenne,Ardenne Jr,1470
+2027-01-27,Enero,W03,Mié,Mateo,Ardenne Jr,Ardenne,880
+2027-01-27,Enero,W03,Mié,Mateo,Ardenne Jr,Ardenne Jr,5230
+2027-01-27,Enero,W03,Mié,Mateo,Ardenne Jr,Ardenne Sport,1420
+2027-01-27,Enero,W03,Mié,Mateo,Ardenne Jr,Bolsas,720
+2027-01-27,Enero,W03,Mié,Andrés,Ardenne Sport,Ardenne Jr,1230
+2027-01-27,Enero,W03,Mié,Andrés,Ardenne Sport,Ardenne Sport,5270
+2027-01-28,Enero,W03,Jue,Valeria,Vireo H,Ardenne Jr,10760
+2027-01-28,Enero,W03,Jue,Valeria,Vireo H,Vireo H,31520
+2027-01-28,Enero,W03,Jue,Valeria,Vireo H,Vireo M,2290
+2027-01-28,Enero,W03,Jue,Valeria,Vireo H,Sport Kids,8960
+2027-01-28,Enero,W03,Jue,Daniela,Vireo H,Ardenne Jr,7220
+2027-01-28,Enero,W03,Jue,Daniela,Vireo H,Vireo H,24660
+2027-01-28,Enero,W03,Jue,Daniela,Vireo H,Sport Kids,3720
+2027-01-28,Enero,W03,Jue,Daniela,Vireo H,Bolsas,2240
+2027-01-28,Enero,W03,Jue,Santiago,Vireo M,Ardenne Jr,6580
+2027-01-28,Enero,W03,Jue,Santiago,Vireo M,Vireo M,27910
+2027-01-28,Enero,W03,Jue,Santiago,Vireo M,Sport Kids,6610
+2027-01-28,Enero,W03,Jue,Renata,Vireo M,Ardenne,7690
+2027-01-28,Enero,W03,Jue,Renata,Vireo M,Vireo M,30780
+2027-01-28,Enero,W03,Jue,Lucía,Ardenne,Ardenne,16460
+2027-01-28,Enero,W03,Jue,Lucía,Ardenne,Ardenne Jr,4390
+2027-01-28,Enero,W03,Jue,Lucía,Ardenne,Sport Kids,5470
+2027-01-28,Enero,W03,Jue,Lucía,Ardenne,Bolsas,4130
+2027-01-28,Enero,W03,Jue,Emiliano,Ardenne,Ardenne,38430
+2027-01-28,Enero,W03,Jue,Emiliano,Ardenne,Vireo M,10230
+2027-01-28,Enero,W03,Jue,Mateo,Ardenne Jr,Ardenne Jr,14400
+2027-01-28,Enero,W03,Jue,Mateo,Ardenne Jr,Sport Kids,5700
+2027-01-28,Enero,W03,Jue,Andrés,Ardenne Sport,Ardenne Jr,1330
+2027-01-28,Enero,W03,Jue,Andrés,Ardenne Sport,Ardenne Sport,14010
+2027-01-29,Enero,W04,Vie,Daniela,Vireo H,Vireo H,66550
+2027-01-29,Enero,W04,Vie,Daniela,Vireo H,Vireo M,21610
+2027-01-29,Enero,W04,Vie,Daniela,Vireo H,Sport Kids,18330
+2027-01-29,Enero,W04,Vie,Santiago,Vireo M,Ardenne Jr,7500
+2027-01-29,Enero,W04,Vie,Santiago,Vireo M,Vireo M,20810
+2027-01-29,Enero,W04,Vie,Renata,Vireo M,Ardenne Jr,4800
+2027-01-29,Enero,W04,Vie,Renata,Vireo M,Vireo H,3580
+2027-01-29,Enero,W04,Vie,Renata,Vireo M,Vireo M,30120
+2027-01-29,Enero,W04,Vie,Renata,Vireo M,Bolsas,6300
+2027-01-29,Enero,W04,Vie,Lucía,Ardenne,Ardenne,52910
+2027-01-29,Enero,W04,Vie,Lucía,Ardenne,Vireo H,5540
+2027-01-29,Enero,W04,Vie,Lucía,Ardenne,Vireo M,9520
+2027-01-29,Enero,W04,Vie,Emiliano,Ardenne,Ardenne,53690
+2027-01-29,Enero,W04,Vie,Emiliano,Ardenne,Ardenne Jr,11090
+2027-01-29,Enero,W04,Vie,Andrés,Ardenne Sport,Ardenne Sport,14910
+2027-01-29,Enero,W04,Vie,Andrés,Ardenne Sport,Vireo H,3570
+2027-01-30,Enero,W04,Sáb,Valeria,Vireo H,Ardenne Sport,22000
+2027-01-30,Enero,W04,Sáb,Valeria,Vireo H,Vireo H,76560
+2027-01-30,Enero,W04,Sáb,Valeria,Vireo H,Bolsas,5680
+2027-01-30,Enero,W04,Sáb,Daniela,Vireo H,Ardenne,9810
+2027-01-30,Enero,W04,Sáb,Daniela,Vireo H,Ardenne Jr,3320
+2027-01-30,Enero,W04,Sáb,Daniela,Vireo H,Ardenne Sport,7130
+2027-01-30,Enero,W04,Sáb,Daniela,Vireo H,Vireo H,35330
+2027-01-30,Enero,W04,Sáb,Santiago,Vireo M,Ardenne,11810
+2027-01-30,Enero,W04,Sáb,Santiago,Vireo M,Ardenne Jr,9480
+2027-01-30,Enero,W04,Sáb,Santiago,Vireo M,Vireo M,45350
+2027-01-30,Enero,W04,Sáb,Renata,Vireo M,Ardenne Sport,6030
+2027-01-30,Enero,W04,Sáb,Renata,Vireo M,Vireo M,32440
+2027-01-30,Enero,W04,Sáb,Renata,Vireo M,Sport Kids,10320
+2027-01-30,Enero,W04,Sáb,Lucía,Ardenne,Ardenne,62860
+2027-01-30,Enero,W04,Sáb,Lucía,Ardenne,Ardenne Jr,14250
+2027-01-30,Enero,W04,Sáb,Emiliano,Ardenne,Ardenne,41750
+2027-01-30,Enero,W04,Sáb,Emiliano,Ardenne,Ardenne Jr,11390
+2027-01-30,Enero,W04,Sáb,Emiliano,Ardenne,Ardenne Sport,3610
+2027-01-30,Enero,W04,Sáb,Emiliano,Ardenne,Vireo H,6830
+2027-01-30,Enero,W04,Sáb,Mateo,Ardenne Jr,Ardenne Jr,24600
+2027-01-30,Enero,W04,Sáb,Mateo,Ardenne Jr,Ardenne Sport,2090
+2027-01-30,Enero,W04,Sáb,Mateo,Ardenne Jr,Vireo M,4010
+2027-01-30,Enero,W04,Sáb,Mateo,Ardenne Jr,Bolsas,3740
+2027-01-30,Enero,W04,Sáb,Andrés,Ardenne Sport,Ardenne,4390
+2027-01-30,Enero,W04,Sáb,Andrés,Ardenne Sport,Ardenne Sport,15430
+2027-01-30,Enero,W04,Sáb,Andrés,Ardenne Sport,Vireo M,2880
+2027-01-30,Enero,W04,Sáb,Andrés,Ardenne Sport,Sport Kids,4480
+2027-01-31,Enero,W04,Dom,Valeria,Vireo H,Ardenne,17390
+2027-01-31,Enero,W04,Dom,Valeria,Vireo H,Ardenne Jr,8970
+2027-01-31,Enero,W04,Dom,Valeria,Vireo H,Vireo H,51810
+2027-01-31,Enero,W04,Dom,Santiago,Vireo M,Vireo M,15180
+2027-01-31,Enero,W04,Dom,Santiago,Vireo M,Sport Kids,4160
+2027-01-31,Enero,W04,Dom,Renata,Vireo M,Vireo H,5930
+2027-01-31,Enero,W04,Dom,Renata,Vireo M,Vireo M,33840
+2027-01-31,Enero,W04,Dom,Lucía,Ardenne,Ardenne,20150
+2027-01-31,Enero,W04,Dom,Lucía,Ardenne,Ardenne Sport,5240
+2027-01-31,Enero,W04,Dom,Mateo,Ardenne Jr,Ardenne,1850
+2027-01-31,Enero,W04,Dom,Mateo,Ardenne Jr,Ardenne Jr,6520
+2027-01-31,Enero,W04,Dom,Mateo,Ardenne Jr,Sport Kids,590
+2027-01-31,Enero,W04,Dom,Mateo,Ardenne Jr,Bolsas,1150
+2027-01-31,Enero,W04,Dom,Andrés,Ardenne Sport,Ardenne Sport,7010
+2027-01-31,Enero,W04,Dom,Andrés,Ardenne Sport,Vireo M,1130
+2027-01-31,Enero,W04,Dom,Andrés,Ardenne Sport,Sport Kids,1270
+2027-01-31,Enero,W04,Dom,Andrés,Ardenne Sport,Bolsas,1330

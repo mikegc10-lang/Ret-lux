@@ -1,0 +1,206 @@
+fecha,mes,vendedor,corner,tickets,piezas
+2027-01-01,Enero,Valeria,Vireo H,10,21
+2027-01-01,Enero,Santiago,Vireo M,10,20
+2027-01-01,Enero,Renata,Vireo M,10,17
+2027-01-01,Enero,Lucía,Ardenne,8,13
+2027-01-01,Enero,Emiliano,Ardenne,12,23
+2027-01-01,Enero,Mateo,Ardenne Jr,4,6
+2027-01-01,Enero,Andrés,Ardenne Sport,3,5
+2027-01-02,Enero,Valeria,Vireo H,13,24
+2027-01-02,Enero,Daniela,Vireo H,26,44
+2027-01-02,Enero,Renata,Vireo M,11,16
+2027-01-02,Enero,Lucía,Ardenne,13,31
+2027-01-02,Enero,Emiliano,Ardenne,7,11
+2027-01-02,Enero,Mateo,Ardenne Jr,5,8
+2027-01-02,Enero,Andrés,Ardenne Sport,4,9
+2027-01-03,Enero,Valeria,Vireo H,25,49
+2027-01-03,Enero,Daniela,Vireo H,11,29
+2027-01-03,Enero,Santiago,Vireo M,8,19
+2027-01-03,Enero,Renata,Vireo M,8,17
+2027-01-03,Enero,Emiliano,Ardenne,10,21
+2027-01-03,Enero,Mateo,Ardenne Jr,4,7
+2027-01-03,Enero,Andrés,Ardenne Sport,3,7
+2027-01-04,Enero,Santiago,Vireo M,3,5
+2027-01-04,Enero,Lucía,Ardenne,5,10
+2027-01-04,Enero,Emiliano,Ardenne,3,5
+2027-01-04,Enero,Andrés,Ardenne Sport,3,5
+2027-01-05,Enero,Valeria,Vireo H,6,9
+2027-01-05,Enero,Daniela,Vireo H,10,20
+2027-01-05,Enero,Santiago,Vireo M,4,7
+2027-01-05,Enero,Renata,Vireo M,3,5
+2027-01-05,Enero,Lucía,Ardenne,5,13
+2027-01-05,Enero,Emiliano,Ardenne,5,7
+2027-01-05,Enero,Mateo,Ardenne Jr,2,3
+2027-01-05,Enero,Andrés,Ardenne Sport,2,5
+2027-01-06,Enero,Valeria,Vireo H,9,19
+2027-01-06,Enero,Daniela,Vireo H,8,18
+2027-01-06,Enero,Santiago,Vireo M,7,13
+2027-01-06,Enero,Renata,Vireo M,5,12
+2027-01-06,Enero,Lucía,Ardenne,3,4
+2027-01-06,Enero,Mateo,Ardenne Jr,2,3
+2027-01-06,Enero,Andrés,Ardenne Sport,2,3
+2027-01-07,Enero,Valeria,Vireo H,7,15
+2027-01-07,Enero,Daniela,Vireo H,16,41
+2027-01-07,Enero,Santiago,Vireo M,6,10
+2027-01-07,Enero,Emiliano,Ardenne,8,13
+2027-01-07,Enero,Mateo,Ardenne Jr,3,7
+2027-01-08,Enero,Valeria,Vireo H,17,36
+2027-01-08,Enero,Daniela,Vireo H,9,18
+2027-01-08,Enero,Renata,Vireo M,7,17
+2027-01-08,Enero,Lucía,Ardenne,8,11
+2027-01-08,Enero,Emiliano,Ardenne,11,17
+2027-01-08,Enero,Mateo,Ardenne Jr,5,7
+2027-01-08,Enero,Andrés,Ardenne Sport,5,9
+2027-01-09,Enero,Valeria,Vireo H,25,50
+2027-01-09,Enero,Daniela,Vireo H,17,42
+2027-01-09,Enero,Santiago,Vireo M,9,21
+2027-01-09,Enero,Renata,Vireo M,8,13
+2027-01-09,Enero,Lucía,Ardenne,9,15
+2027-01-09,Enero,Emiliano,Ardenne,8,16
+2027-01-09,Enero,Mateo,Ardenne Jr,5,9
+2027-01-09,Enero,Andrés,Ardenne Sport,9,23
+2027-01-10,Enero,Daniela,Vireo H,8,13
+2027-01-10,Enero,Santiago,Vireo M,9,19
+2027-01-10,Enero,Renata,Vireo M,9,20
+2027-01-10,Enero,Lucía,Ardenne,11,25
+2027-01-10,Enero,Emiliano,Ardenne,5,7
+2027-01-10,Enero,Andrés,Ardenne Sport,2,5
+2027-01-11,Enero,Valeria,Vireo H,6,15
+2027-01-11,Enero,Daniela,Vireo H,8,14
+2027-01-11,Enero,Santiago,Vireo M,5,10
+2027-01-11,Enero,Renata,Vireo M,7,18
+2027-01-11,Enero,Lucía,Ardenne,4,9
+2027-01-11,Enero,Emiliano,Ardenne,4,7
+2027-01-11,Enero,Mateo,Ardenne Jr,2,4
+2027-01-11,Enero,Andrés,Ardenne Sport,1,2
+2027-01-12,Enero,Valeria,Vireo H,7,11
+2027-01-12,Enero,Santiago,Vireo M,4,9
+2027-01-12,Enero,Renata,Vireo M,4,8
+2027-01-12,Enero,Lucía,Ardenne,6,12
+2027-01-12,Enero,Mateo,Ardenne Jr,1,1
+2027-01-12,Enero,Andrés,Ardenne Sport,2,3
+2027-01-13,Enero,Valeria,Vireo H,5,8
+2027-01-13,Enero,Daniela,Vireo H,6,15
+2027-01-13,Enero,Santiago,Vireo M,3,5
+2027-01-13,Enero,Emiliano,Ardenne,5,11
+2027-01-13,Enero,Mateo,Ardenne Jr,3,7
+2027-01-14,Enero,Valeria,Vireo H,8,15
+2027-01-14,Enero,Santiago,Vireo M,5,10
+2027-01-14,Enero,Renata,Vireo M,4,6
+2027-01-14,Enero,Lucía,Ardenne,4,9
+2027-01-14,Enero,Emiliano,Ardenne,12,18
+2027-01-14,Enero,Mateo,Ardenne Jr,5,9
+2027-01-14,Enero,Andrés,Ardenne Sport,5,11
+2027-01-15,Enero,Valeria,Vireo H,15,27
+2027-01-15,Enero,Daniela,Vireo H,14,31
+2027-01-15,Enero,Renata,Vireo M,7,17
+2027-01-15,Enero,Lucía,Ardenne,10,23
+2027-01-15,Enero,Emiliano,Ardenne,8,14
+2027-01-15,Enero,Mateo,Ardenne Jr,4,8
+2027-01-15,Enero,Andrés,Ardenne Sport,5,8
+2027-01-16,Enero,Daniela,Vireo H,19,29
+2027-01-16,Enero,Santiago,Vireo M,7,13
+2027-01-16,Enero,Renata,Vireo M,8,13
+2027-01-16,Enero,Lucía,Ardenne,10,19
+2027-01-16,Enero,Emiliano,Ardenne,17,38
+2027-01-16,Enero,Andrés,Ardenne Sport,5,13
+2027-01-17,Enero,Valeria,Vireo H,12,23
+2027-01-17,Enero,Daniela,Vireo H,16,25
+2027-01-17,Enero,Santiago,Vireo M,9,16
+2027-01-17,Enero,Renata,Vireo M,7,15
+2027-01-17,Enero,Lucía,Ardenne,16,31
+2027-01-17,Enero,Emiliano,Ardenne,8,16
+2027-01-17,Enero,Mateo,Ardenne Jr,3,6
+2027-01-17,Enero,Andrés,Ardenne Sport,4,6
+2027-01-18,Enero,Valeria,Vireo H,8,13
+2027-01-18,Enero,Daniela,Vireo H,5,10
+2027-01-18,Enero,Santiago,Vireo M,3,5
+2027-01-18,Enero,Renata,Vireo M,5,11
+2027-01-18,Enero,Lucía,Ardenne,7,17
+2027-01-18,Enero,Mateo,Ardenne Jr,3,4
+2027-01-18,Enero,Andrés,Ardenne Sport,2,3
+2027-01-19,Enero,Valeria,Vireo H,8,12
+2027-01-19,Enero,Daniela,Vireo H,9,17
+2027-01-19,Enero,Santiago,Vireo M,4,8
+2027-01-19,Enero,Emiliano,Ardenne,6,10
+2027-01-19,Enero,Mateo,Ardenne Jr,2,3
+2027-01-20,Enero,Valeria,Vireo H,10,25
+2027-01-20,Enero,Renata,Vireo M,4,8
+2027-01-20,Enero,Lucía,Ardenne,4,6
+2027-01-20,Enero,Emiliano,Ardenne,3,6
+2027-01-20,Enero,Mateo,Ardenne Jr,1,2
+2027-01-20,Enero,Andrés,Ardenne Sport,1,2
+2027-01-21,Enero,Valeria,Vireo H,8,18
+2027-01-21,Enero,Daniela,Vireo H,11,27
+2027-01-21,Enero,Renata,Vireo M,5,10
+2027-01-21,Enero,Lucía,Ardenne,9,19
+2027-01-21,Enero,Emiliano,Ardenne,8,13
+2027-01-21,Enero,Mateo,Ardenne Jr,4,9
+2027-01-21,Enero,Andrés,Ardenne Sport,3,5
+2027-01-22,Enero,Valeria,Vireo H,17,29
+2027-01-22,Enero,Daniela,Vireo H,25,41
+2027-01-22,Enero,Santiago,Vireo M,7,15
+2027-01-22,Enero,Renata,Vireo M,9,16
+2027-01-22,Enero,Lucía,Ardenne,10,19
+2027-01-22,Enero,Emiliano,Ardenne,10,21
+2027-01-22,Enero,Mateo,Ardenne Jr,4,9
+2027-01-22,Enero,Andrés,Ardenne Sport,3,5
+2027-01-23,Enero,Daniela,Vireo H,16,38
+2027-01-23,Enero,Santiago,Vireo M,11,22
+2027-01-23,Enero,Renata,Vireo M,8,16
+2027-01-23,Enero,Lucía,Ardenne,19,44
+2027-01-23,Enero,Emiliano,Ardenne,18,46
+2027-01-23,Enero,Andrés,Ardenne Sport,5,11
+2027-01-24,Enero,Valeria,Vireo H,17,42
+2027-01-24,Enero,Daniela,Vireo H,9,21
+2027-01-24,Enero,Santiago,Vireo M,5,8
+2027-01-24,Enero,Renata,Vireo M,7,13
+2027-01-24,Enero,Lucía,Ardenne,13,30
+2027-01-24,Enero,Mateo,Ardenne Jr,4,9
+2027-01-24,Enero,Andrés,Ardenne Sport,4,7
+2027-01-25,Enero,Valeria,Vireo H,10,22
+2027-01-25,Enero,Daniela,Vireo H,6,10
+2027-01-25,Enero,Emiliano,Ardenne,3,6
+2027-01-25,Enero,Mateo,Ardenne Jr,2,3
+2027-01-26,Enero,Valeria,Vireo H,10,18
+2027-01-26,Enero,Santiago,Vireo M,6,10
+2027-01-26,Enero,Renata,Vireo M,3,6
+2027-01-26,Enero,Lucía,Ardenne,5,8
+2027-01-26,Enero,Emiliano,Ardenne,4,7
+2027-01-26,Enero,Mateo,Ardenne Jr,3,7
+2027-01-26,Enero,Andrés,Ardenne Sport,2,5
+2027-01-27,Enero,Valeria,Vireo H,6,9
+2027-01-27,Enero,Daniela,Vireo H,7,12
+2027-01-27,Enero,Renata,Vireo M,6,15
+2027-01-27,Enero,Lucía,Ardenne,6,14
+2027-01-27,Enero,Emiliano,Ardenne,3,5
+2027-01-27,Enero,Mateo,Ardenne Jr,2,4
+2027-01-27,Enero,Andrés,Ardenne Sport,1,2
+2027-01-28,Enero,Valeria,Vireo H,13,33
+2027-01-28,Enero,Daniela,Vireo H,8,19
+2027-01-28,Enero,Santiago,Vireo M,9,23
+2027-01-28,Enero,Renata,Vireo M,10,20
+2027-01-28,Enero,Lucía,Ardenne,6,13
+2027-01-28,Enero,Emiliano,Ardenne,9,20
+2027-01-28,Enero,Mateo,Ardenne Jr,4,10
+2027-01-28,Enero,Andrés,Ardenne Sport,3,6
+2027-01-29,Enero,Daniela,Vireo H,18,34
+2027-01-29,Enero,Santiago,Vireo M,7,10
+2027-01-29,Enero,Renata,Vireo M,11,26
+2027-01-29,Enero,Lucía,Ardenne,13,31
+2027-01-29,Enero,Emiliano,Ardenne,13,24
+2027-01-29,Enero,Andrés,Ardenne Sport,4,6
+2027-01-30,Enero,Valeria,Vireo H,18,33
+2027-01-30,Enero,Daniela,Vireo H,10,22
+2027-01-30,Enero,Santiago,Vireo M,13,19
+2027-01-30,Enero,Renata,Vireo M,10,25
+2027-01-30,Enero,Lucía,Ardenne,19,39
+2027-01-30,Enero,Emiliano,Ardenne,12,23
+2027-01-30,Enero,Mateo,Ardenne Jr,6,9
+2027-01-30,Enero,Andrés,Ardenne Sport,5,13
+2027-01-31,Enero,Valeria,Vireo H,15,39
+2027-01-31,Enero,Santiago,Vireo M,3,7
+2027-01-31,Enero,Renata,Vireo M,8,16
+2027-01-31,Enero,Lucía,Ardenne,5,12
+2027-01-31,Enero,Mateo,Ardenne Jr,2,4
+2027-01-31,Enero,Andrés,Ardenne Sport,3,5

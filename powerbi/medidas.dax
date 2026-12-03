@@ -1,0 +1,67 @@
+// =====================================================================
+// Medidas DAX · Control de ventas (retail de lujo, datos sintéticos)
+// Modelo: ver powerbi/GUIA.md
+//   calendario[fecha]      1 ─ * ventas_detalle[fecha]
+//   calendario[fecha]      1 ─ * tickets_diarios[fecha]
+//   vendedores[vendedor]   1 ─ * ventas_detalle[vendedor], tickets_diarios[vendedor], metas[vendedor]
+//   corners[corner]        1 ─ * vendedores[corner]
+// =====================================================================
+
+Venta = SUM ( ventas_detalle[venta] )
+
+// metas no se relaciona con calendario: TREATAS pasa el filtro de mes
+Meta mes =
+CALCULATE ( SUM ( metas[meta_mensual] ), TREATAS ( VALUES ( calendario[mes] ), metas[mes] ) )
+
+Meta día = SUM ( calendario[meta_dia] )
+
+Tickets = SUM ( tickets_diarios[tickets] )
+
+Piezas = SUM ( tickets_diarios[piezas] )
+
+Cumplimiento % = DIVIDE ( [Venta], [Meta mes] )
+
+Ticket promedio = DIVIDE ( [Venta], [Tickets] )
+
+Piezas por ticket = DIVIDE ( [Piezas], [Tickets] )
+
+// Venta de marcas distintas al córner del vendedor
+Venta cruzada =
+SUMX (
+    FILTER ( ventas_detalle, ventas_detalle[marca] <> ventas_detalle[corner] ),
+    ventas_detalle[venta]
+)
+
+Venta cruzada % = DIVIDE ( [Venta cruzada], [Venta] )
+
+// ---- Proyección de cierre ------------------------------------------
+// Usa un parámetro "Corte" (Modelado › Nuevo parámetro › Rango numérico 1–31)
+// que crea la tabla Corte con la medida [Valor de Corte].
+
+Fecha de corte =
+DATE ( YEAR ( MIN ( calendario[fecha] ) ), MONTH ( MIN ( calendario[fecha] ) ), [Valor de Corte] )
+
+Venta al corte =
+VAR f = [Fecha de corte]
+RETURN CALCULATE ( [Venta], calendario[fecha] <= f )
+
+Meta tienda al corte =
+VAR f = [Fecha de corte]
+RETURN CALCULATE ( [Meta día], calendario[fecha] <= f )
+
+// % de la meta del mes que ya debía estar vendido al corte (igual para todos los vendedores)
+Avance esperado al corte = DIVIDE ( [Meta tienda al corte], [Meta día] )
+
+Ritmo al corte = DIVIDE ( [Venta al corte], [Meta mes] * [Avance esperado al corte] )
+
+Proyección de cierre = [Ritmo al corte] * [Meta mes]
+
+Brecha proyectada = [Proyección de cierre] - [Meta mes]
+
+Días restantes con meta =
+VAR f = [Fecha de corte]
+RETURN CALCULATE ( COUNTROWS ( calendario ), calendario[fecha] > f, calendario[meta_dia] > 0 )
+
+Necesario por día = DIVIDE ( MAX ( 0, [Meta mes] - [Venta al corte] ), [Días restantes con meta] )
+
+Estado = IF ( [Proyección de cierre] >= [Meta mes], "✔ En camino", "⚠ En riesgo" )
